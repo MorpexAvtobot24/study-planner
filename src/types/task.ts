@@ -21,4 +21,15 @@ export interface Task {
   completed: boolean
   priority: TaskPriority
   category: string
+  // Client-owned metadata: DummyJSON API не повертає ці поля, ними володіє клієнт
+  createdBy: string
+  createdAt: string
+}
+
+export interface AuthUser {
+  id: number
+  username: string
+  email: string
+  firstName: string
+  lastName: string
 }
